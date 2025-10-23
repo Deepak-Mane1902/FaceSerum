@@ -2,8 +2,8 @@ import React from 'react'
 
 const Info2 = () => {
   return (
-<div className="info w-full mt-[120vh]  h-[86vh] flex justify-center px-[4%]  gap-[4%] bg-[url('./img/ing.jpg')] bg-no-repeat bg-cover">
-
+<div className="info w-full mt-[120vh]  h-[86vh] flex justify-center px-[4%]  gap-[4%]  bg-no-repeat bg-cover relative">
+    <img src="./img/ing.jpg" alt=" Banner Image" className='absolute w-full' />
   <div className="info-container w-[820px] h-[310px] relative left-[-14vw] top-[60vh] flex">
   <span className='w-[50%] h-full bg-[#F4E5CA] relative flex flex-col items-center px-4 pt-4 gap-5'>
         <h3 className='text-3xl font-semibold text-zinc-800'>ADAPTS TO <br />

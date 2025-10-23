@@ -15,9 +15,7 @@ const Info = () => {
      </ul>
      </div>
 
-
-     <div className="section1 bg-[url('./img/info.jpg')] w-[30%] h-[90vh]">
-     </div>
+      <img src="./img/info.jpg" alt="" className="section1 bg-[url('')] w-[30%] h-[90vh]" />
 
 
      <div className="section1  w-[30%] h-full">
